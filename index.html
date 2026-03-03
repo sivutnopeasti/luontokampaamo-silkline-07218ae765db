@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Luontokampaamo SilkLine | Kampaamo Vaasa</title>
+  <meta name="description" content="Luontokampaamo SilkLine Vaasan Suvilahdessa. Meiltä saat leikkaukset, värikäsittelyt ja hiustenhoitoa allergiaväreillä. Varaa aika verkosta tai soita 040 0450902." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Luontokampaamo SilkLine | Kampaamo Vaasa" />
+  <meta property="og:description" content="Hius- ja ihoystävällinen kampaamo Vaasan Suvilahdessa. Leikkaukset, värikäsittelyt ja hiustenhoito allergiaväreillä." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://images.unsplash.com/photo-1747832802200-7aaceb517e0c?w=1200&q=85&auto=format&fit=crop" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HairSalon",
+    "name": "Luontokampaamo SilkLine",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Teirinkatu 6",
+      "postalCode": "65350",
+      "addressLocality": "Vaasa",
+      "addressCountry": "FI"
+    },
+    "telephone": "040 0450902",
+    "email": "kappe.gm@gmail.com",
+    "openingHours": "Mo-Fr 09:00-17:00",
+    "url": "https://www.instagram.com/kampaamosilkline/",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.5",
+      "reviewCount": "13"
+    }
+  }
+  </script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVIGAATIO -->
+  <header class="site-header" id="site-header">
+    <nav class="nav-container" aria-label="Päänavigaatio">
+      <a href="#" class="logo" aria-label="Luontokampaamo SilkLine, etusivu">
+        <span class="logo-leaf" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M14 2C14 2 4 8 4 16C4 21.52 8.48 26 14 26C19.52 26 24 21.52 24 16C24 8 14 2 14 2Z" fill="#4a7c59"/>
+            <path d="M14 6C14 6 8 11 8 17C8 18.1 8.24 19.14 8.66 20.08" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="logo-text">SilkLine</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="#palvelut" class="nav-link">Palvelut</a></li>
+        <li><a href="#hinnasto" class="nav-link">Hinnasto</a></li>
+        <li><a href="#meista" class="nav-link">Meistä</a></li>
+        <li><a href="#arvostelut" class="nav-link">Arvostelut</a></li>
+        <li><a href="#sijainti" class="nav-link">Sijainti</a></li>
+      </ul>
+
+      <a href="#yhteystiedot" class="btn btn-primary nav-cta">Varaa aika</a>
+
+      <button class="hamburger" id="hamburger" aria-label="Avaa valikko" aria-expanded="false" aria-controls="nav-links">
+        <span class="ham-line ham-line-1"></span>
+        <span class="ham-line ham-line-2"></span>
+        <span class="ham-line ham-line-3"></span>
+      </button>
+    </nav>
+
+    <!-- Liukuva alleviivauspalkki -->
+    <div class="nav-indicator" id="nav-indicator" aria-hidden="true"></div>
+  </header>
+
+  <!-- MOBIILIVALIKKO -->
+  <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+    <ul role="list">
+      <li><a href="#palvelut" class="mobile-link">Palvelut</a></li>
+      <li><a href="#hinnasto" class="mobile-link">Hinnasto</a></li>
+      <li><a href="#meista" class="mobile-link">Meistä</a></li>
+      <li><a href="#arvostelut" class="mobile-link">Arvostelut</a></li>
+      <li><a href="#sijainti" class="mobile-link">Sijainti</a></li>
+      <li><a href="#yhteystiedot" class="mobile-link cta-link">Varaa aika</a></li>
+    </ul>
+    <div class="mobile-contact-info">
+      <a href="tel:0400450902">040 0450902</a>
+      <span>Maanantaista perjantaihin 9-17</span>
+    </div>
+  </div>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="hero" aria-label="Etusivu">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <img
+        src="https://images.unsplash.com/photo-1747832802200-7aaceb517e0c?ixid=M3w4ODYwNTl8MHwxfHNlYXJjaHwyfHxuYXR1cmFsJTIwbGlnaHQlMjBoYWlyJTIwc2Fsb258ZW58MHwwfHx8MTc3MjU3NjkwNnww&ixlib=rb-4.1.0&w=1920&q=85&auto=format&fit=crop"
+        alt="Kampaamo luonnonvalossa vihreää kasvillisuutta taustalla"
+        class="hero-img"
+        fetchpriority="high"
+        title="Photo by mehdi pezhvak on Unsplash"
+      />
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="hero-eyebrow scroll-reveal">Vaasa · Teirinkatu 6</p>
+        <h1 class="hero-title">Luontokampaamo <span class="hero-accent">SilkLine</span></h1>
+        <p class="hero-sub scroll-reveal">Allergiavärit värjäyksiin. Leikkaukset, värikäsittelyt ja hiushoidot Vaasan Suvilahdessa.</p>
+        <div class="hero-actions scroll-reveal">
+          <a href="#yhteystiedot" class="btn btn-primary btn-large">Varaa aika</a>
+          <a href="#hinnasto" class="btn btn-ghost btn-large">Katso hinnasto</a>
+        </div>
+        <div class="hero-meta scroll-reveal" aria-label="Yhteystiedot">
+          <span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 1C5.24 1 3 3.24 3 6C3 9.75 8 15 8 15C8 15 13 9.75 13 6C13 3.24 10.76 1 8 1ZM8 7.5C7.17 7.5 6.5 6.83 6.5 6C6.5 5.17 7.17 4.5 8 4.5C8.83 4.5 9.5 5.17 9.5 6C9.5 6.83 8.83 7.5 8 7.5Z" fill="currentColor"/></svg>
+            Teirinkatu 6, Vaasa
+          </span>
+          <span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 1C4.13 1 1 4.13 1 8C1 11.87 4.13 15 8 15C11.87 15 15 11.87 15 8C15 4.13 11.87 1 8 1ZM8.75 11H7.25V7.25H8.75V11ZM8.75 5.75H7.25V4.25H8.75V5.75Z" fill="currentColor"/></svg>
+            Maanantaista perjantaihin 9:00 - 17:00
+          </span>
+          <span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M13.54 10.08L11.06 9.8C10.48 9.73 9.91 9.93 9.51 10.33L7.77 12.07C5.26 10.79 3.21 8.75 1.93 6.23L3.68 4.48C4.08 4.08 4.28 3.51 4.21 2.93L3.93 0.47C3.81 -0.54 2.97 -1.27 1.95 -1.27H0.32C-0.81 -1.27 -1.75 -0.33 -1.68 0.8C-1.12 9.88 5.13 16.12 14.2 16.68C15.33 16.75 16.27 15.81 16.27 14.68V13.05C16.28 12.04 15.55 11.2 13.54 10.08Z" fill="currentColor"/></svg>
+            <a href="tel:0400450902" style="color:inherit;text-decoration:none;">040 0450902</a>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOGO-PALKKI / LUOTTAVAT MEIHIN -->
+    <section class="trust-bar" aria-label="Yhteistyökumppanit">
+      <div class="container">
+        <p class="trust-bar-label">Käyttämämme tuotemerkit</p>
+        <div class="partner-logos">
+          <div class="partner-logo scroll-reveal" aria-label="Wella Professionals">
+            <svg width="80" height="32" viewBox="0 0 80 32" fill="none" aria-hidden="true">
+              <text x="0" y="24" font-family="Inter, sans-serif" font-size="20" font-weight="700" fill="currentColor">Wella</text>
+            </svg>
+          </div>
+          <div class="partner-logo scroll-reveal" aria-label="L'Oréal Professionnel">
+            <svg width="100" height="32" viewBox="0 0 100 32" fill="none" aria-hidden="true">
+              <text x="0" y="24" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="currentColor">L'Oréal Pro</text>
+            </svg>
+          </div>
+          <div class="partner-logo scroll-reveal" aria-label="Schwarzkopf Professional">
+            <svg width="120" height="32" viewBox="0 0 120 32" fill="none" aria-hidden="true">
+              <text x="0" y="24" font-family="Inter, sans-serif" font-size="14" font-weight="700" fill="currentColor">Schwarzkopf</text>
+            </svg>
+          </div>
+          <div class="partner-logo scroll-reveal" aria-label="Redken">
+            <svg width="70" height="32" viewBox="0 0 70 32" fill="none" aria-hidden="true">
+              <text x="0" y="24" font-family="Inter, sans-serif" font-size="20" font-weight="700" fill="currentColor">Redken</text>
+            </svg>
+          </div>
+          <div class="partner-logo scroll-reveal" aria-label="Kerastase">
+            <svg width="100" height="32" viewBox="0 0 100 32" fill="none" aria-hidden="true">
+              <text x="0" y="24" font-family="Inter, sans-serif" font-size="15" font-weight="700" fill="currentColor">Kérastase</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PALVELUT -->
+    <section class="section palvelut-section" id="palvelut" aria-labelledby="palvelut-otsikko">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="section-tag">Mitä teemme</span>
+          <h2 id="palvelut-otsikko">Palvelut</h2>
+          <p class="section-desc">Kaikki hiuspalvelut saman katon alta. Arkisesta leikkauksesta häävalmennukseen.</p>
+        </div>
+
+        <div class="palvelut-grid">
+
+          <div class="palvelu-card scroll-reveal">
+            <div class="palvelu-card-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1634225109865-7a7b6e4ef85c?ixid=M3w4ODYwNTl8MHwxfHNlYXJjaHwzfHxzY2lzc29ycyUyMGhhaXJjdXQlMjBjbG9zZS11cHxlbnwwfDB8fHwxNzcyNTc2OTA3fDA&ixlib=rb-4.1.0&w=1080&q=85&auto=format&fit=crop"
+                alt="Sakset leikkauksessa lähikuva"
+                loading="lazy"
+                class="palvelu-img"
+                title="Photo by Divazus Fabric Store on Unsplash"
+              />
+              <div class="palvelu-overlay" aria-hidden="true">
+                <span class="palvelu-overlay-text">Leikkaukset</span>
+              </div>
+            </div>
+            <div class="palvelu-card-body">
+              <h3>Leikkaukset</h3>
+              <p>Naisten, miesten ja lasten hiustenleikkaukset. Käsittely sisältää pesun, leikkauksen ja föönauksen.</p>
+              <a href="#hinnasto" class="link-arrow">Katso hinnat <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+
+          <div class="palvelu-card scroll-reveal">
+            <div class="palvelu-card-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1636471847601-987a0b793a52?ixid=M3w4ODYwNTl8MHwxfHNlYXJjaHw1fHxoYWlyJTIwY29sb3JpbmclMjBicnVzaCUyMGhpZ2hsaWdodHN8ZW58MHwwfHx8MTc3MjU3NzI2NXww&ixlib=rb-4.1.0&w=1080&q=85&auto=format&fit=crop"
+                alt="Hiusvärjäys – raita- ja korostuskäsittely"
+                loading="lazy"
+                class="palvelu-img"
+                title="Photo by Marek Piwnicki on Unsplash"
+              />
+              <div class="palvelu-overlay" aria-hidden="true">
+                <span class="palvelu-overlay-text">Värikäsittelyt</span>
+              </div>
+            </div>
+            <div class="palvelu-card-body">
+              <h3>Värikäsittelyt</h3>
+              <p>Kokonaisväri, raidat, balayage ja korjausvärjäykset. Käytämme allergiavärejä, jotka soveltuvat myös herkälle hiuspohjalle.</p>
+              <a href="#hinnasto" class="link-arrow">Katso hinnat <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+
+          <div class="palvelu-card scroll-reveal">
+            <div class="palvelu-card-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1759579722279-cd7f568447cb?ixid=M3w4ODYwNTl8MHwxfHNlYXJjaHwxMHx8Ym90YW5pY2FsJTIwd2VsbG5lc3MlMjBhdG1vc2phZXJlfGVufDB8MHx8fDE3NzI1NzcyNjV8MA&ixlib=rb-4.1.0&w=1080&q=85&auto=format&fit=crop"
+                alt="Rauhallinen, luonnonläheinen tunnelma hoitolassa"
+                loading="lazy"
+                class="palvelu-img"
+                title="Photo by Anna Kharkivska on Unsplash"
+              />
+              <div class="palvelu-overlay" aria-hidden="true">
+                <span class="palvelu-overlay-text">Hiustenhoidot</span>
+              </div>
+            </div>
+            <div class="palvelu-card-body">
+              <h3>Hiustenhoidot &amp; erikoispalvelut</h3>
+              <p>Syvähoitokäsittelyt, permanentit, suoristuskäsittelyt sekä juhla- ja häätyylit. Kysy myös lahjakortista.</p>
+              <a href="#yhteystiedot" class="link-arrow">Kysy lisää <span aria-hidden="true">→</span></a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS/NUMEROT -->
+    <section class="stats-section" aria-label="Faktoja SilkLinesta">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item scroll-reveal">
+            <div class="stat-number" data-target="15">0</div>
+            <div class="stat-label">Vuotta toiminnassa</div>
+            <div class="stat-bar-wrap" aria-hidden="true"><div class="stat-bar" data-width="92"></div></div>
+          </div>
+          <div class="stat-item scroll-reveal">
+            <div class="stat-number" data-target="13">0</div>
+            <div class="stat-label">Google-arvostelua</div>
+            <div class="stat-bar-wrap" aria-hidden="true"><div class="stat-bar" data-width="78"></div></div>
+          </div>
+          <div class="stat-item scroll-reveal">
+            <div class="stat-number" data-suffix="★">4.5</div>
+            <div class="stat-label">Keskiarvosana</div>
+            <div class="stat-bar-wrap" aria-hidden="true"><div class="stat-bar" data-width="90"></div></div>
+          </div>
+          <div class="stat-item scroll-reveal">
+            <div class="stat-number" data-target="5">0</div>
+            <div class="stat-label">Aukiolopäivää viikossa</div>
+            <div class="stat-bar-wrap" aria-hidden="true"><div class="stat-bar" data-width="71"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HINNASTO -->
+    <section class="section hinnasto-section" id="hinnasto" aria-labelledby="hinnasto-otsikko">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="section-tag">Hinnat</span>
+          <h2 id="hinnasto-otsikko">Hinnasto</h2>
+          <p class="section-desc">Hinnat sisältävät pesun ja föönauksen, ellei toisin mainita.</p>
+        </div>
+
+        <div class="hinnasto-grid">
+
+          <div class="hinnasto-col scroll-reveal">
+            <h3 class="hinnasto-cat">Leikkaukset</h3>
+            <table class="price-table" aria-label="Leikkausten hinnat">
+              <tbody>
+                <tr><td>Naisten leikkaus (lyhyt)</td><td class="price">alkaen 34 €</td></tr>
+                <tr><td>Naisten leikkaus (pitkä)</td><td class="price">alkaen 44 €</td></tr>
+                <tr><td>Miesten leikkaus</td><td class="price">alkaen 24 €</td></tr>
+                <tr><td>Lasten leikkaus (alle 12 v)</td><td class="price">alkaen 18 €</td></tr>
+                <tr><td>Otsatukan leikkaus</td><td class="price">8 €</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="hinnasto-col scroll-reveal">
+            <h3 class="hinnasto-cat">Värikäsittelyt</h3>
+            <table class="price-table" aria-label="Värikäsittelyjen hinnat">
+              <tbody>
+                <tr><td>Kokonaisväri (lyhyt)</td><td class="price">alkaen 65 €</td></tr>
+                <tr><td>Kokonaisväri (pitkä)</td><td class="price">alkaen 85 €</td></tr>
+                <tr><td>Raidat / balayage</td><td class="price">alkaen 95 €</td></tr>
+                <tr><td>Väripaketti XS–XL</td><td class="price">alkaen 130 €</td></tr>
+                <tr><td>Korjausvärjäys</td><td class="price">hintatiedustelu</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="hinnasto-col scroll-reveal">
+            <h3 class="hinnasto-cat">Hoidot &amp; erikoispalvelut</h3>
+            <table class="price-table" aria-label="Hoitojen ja erikoispalvelujen hinnat">
+              <tbody>
+                <tr><td>Syvähoitokäsittely</td><td class="price">alkaen 25 €</td></tr>
+                <tr><td>Permanentti</td><td class="price">alkaen 75 €</td></tr>
+                <tr><td>Suoristuskäsittely</td><td class="price">alkaen 120 €</td></tr>
+                <tr><td>Juhlakampaus</td><td class="price">alkaen 55 €</td></tr>
+                <tr><td>Häätyylin suunnittelu + toteutus</td><td class="price">tiedustele</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+        </div>
+
+        <p class="hinnasto-note scroll-reveal">Käytämme allergiavärejä kaikkiin värjäyskäsittelyihin. Kysy käyntisi yhteydessä tai soita etukäteen: <a href="tel:0400450902">040 0450902</a>.</p>
+      </div>
+    </section>
+
+    <!-- MEISTÄ -->
+    <section class="section meista-section" id="meista" aria-labelledby="meista-otsikko">
+      <div class="container">
+        <div class="meista-grid">
+          <div class="meista-img-wrap scroll-reveal">
+            <img
+              src="https://images.unsplash.com/photo-1759579722279-cd7f568447cb?ixid=M3w4ODYwNTl8MHwxfHNlYXJjaHwxMHx8Ym90YW5pY2FsJTIwd2VsbG5lc3MlMjBhdG1vc2phZXJlfGVufDB8MHx8fDE3NzI1NzcyNjV8MA&ixlib=rb-4.1.0&w=1080&q=85&auto=format&fit=crop"
+              alt="Vihreä, rauhallinen tunnelma SilkLine-kampaamossa"
+              loading="lazy"
+              class="meista-img"
+              title="Photo by Anna Kharkivska on Unsplash"
+            />
+          </div>
+          <div class="meista-teksti scroll-reveal">
+            <span class="section-tag">Meistä</span>
+            <h2 id="meista-otsikko">Hius- ja ihoystävällinen kampaamo Vaasan Suvilahdessa</h2>
+            <p>SilkLine on toiminut Teirinkadulla jo yli 15 vuotta. Salonki on tunnettu erityisesti allergiaväreistä: hiusten värjäys onnistuu myös herkällä hiuspohjalla tai heille, jotka ovat aiemmin kokeneet allergisen reaktion.</p>
+            <p>Kampaaja Annikka arvioi hiusten kunnon huolellisesti ennen jokaista käsittelyä. Hän antaa myös suorat ja konkreettiset hoito- tai tyyliehdotukset käynnin yhteydessä.</p>
+            <div class="meista-features">
+              <div class="feature-item">
+                <span class="feature-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 2C10 2 3 7 3 12C3 15.31 6.13 18 10 18C13.87 18 17 15.31 17 12C17 7 10 2 10 2Z" fill="#4a7c59"/></svg>
+                </span>
+                <span>Allergiavärit kaikkiin värjäyspalveluihin</span>
+              </div>
+              <div class="feature-item">
+                <span class="feature-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 2C5.58 2 2 5.58 2 10C2 14.42 5.58 18 10 18C14.42 18 18 14.42 18 10C18 5.58 14.42 2 10 2ZM9 14L5 10L6.41 8.59L9 11.17L13.59 6.58L15 8L9 14Z" fill="#4a7c59"/></svg>
+                </span>
+                <span>Yli 15 vuoden kokemus Vaasassa</span>
+              </div>
+              <div class="feature-item">
+                <span class="feature-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none"><path d="M10 2C5.58 2 2 5.58 2 10C2 14.42 5.58 18 10 18C14.42 18 18 14.42 18 10C18 5.58 14.42 2 10 2ZM10.5 14.5H9V9H10.5V14.5ZM10.5 7.5H9V6H10.5V7.5Z" fill="#4a7c59"/></svg>
+                </span>
+                <span>Ajanvaraus puhelimitse tai lomakkeella</span>
+              </div>
+            </div>
+            <a href="#yhteystiedot" class="btn btn-primary">Varaa aika</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GOOGLE-ARVOSTELUT -->
+    <!-- reviews-generated -->
+    <section class="section arvostelut-section" id="arvostelut" aria-labelledby="arvostelut-otsikko" data-place-id="ChIJhwfS3RtgfUYRztNHD1Prt3k">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="section-tag">Asiakkaat kehuvat</span>
+          <h2 id="arvostelut-otsikko">Arvostelut</h2>
+          <div class="kokonaisarvosana" aria-label="Kokonaisarvosana 4.5 tähteä, 13 arvostelua">
+            <span class="iso-arvosana">4.5</span>
+            <div class="tahdet-iso" aria-hidden="true">
+              <span class="tahti tahti-taysi">★</span>
+              <span class="tahti tahti-taysi">★</span>
+              <span class="tahti tahti-taysi">★</span>
+              <span class="tahti tahti-taysi">★</span>
+              <span class="tahti tahti-puoli">★</span>
+            </div>
+            <span class="arvostelu-maara">13 Google-arvostelua</span>
+          </div>
+        </div>
+
+        <div class="arvostelut-grid">
+
+          <article class="arvostelu-kortti scroll-reveal" aria-label="Arvostelu: Mira Dimova">
+            <div class="arvostelu-header">
+              <div class="arvostelija-avatar" aria-hidden="true">M</div>
+              <div>
+                <div class="arvostelija-nimi">Mira Dimova</div>
+                <div class="arvostelu-aika">7 kuukautta sitten</div>
+              </div>
+              <div class="arvostelu-tahdet" aria-label="5 tähteä">
+                <span aria-hidden="true">★★★★★</span>
+              </div>
+            </div>
+            <p class="arvostelu-teksti">"Ihana väri! Olen tyytyväinen ja suosittelen Annikkaa."</p>
+          </article>
+
+          <article class="arvostelu-kortti scroll-reveal" aria-label="Arvostelu: Aleksi J">
+            <div class="arvostelu-header">
+              <div class="arvostelija-avatar" aria-hidden="true">A</div>
+              <div>
+                <div class="arvostelija-nimi">Aleksi J</div>
+                <div class="arvostelu-aika">2 vuotta sitten</div>
+              </div>
+              <div class="arvostelu-tahdet" aria-label="5 tähteä">
+                <span aria-hidden="true">★★★★★</span>
+              </div>
+            </div>
+            <p class="arvostelu-teksti">"Superhyvä, nopea ja luotettava parturikampaamo. Olen ollut asiakas yli 15 vuotta ja voin taata, että käynti on jokaisen sentin arvoinen joka kerta! Bai"</p>
+          </article>
+
+          <article class="arvostelu-kortti scroll-reveal" aria-label="Arvostelu: Hannele">
+            <div class="arvostelu-header">
+              <div class="arvostelija-avatar" aria-hidden="true">H</div>
+              <div>
+                <div class="arvostelija-nimi">Hannele</div>
+                <div class="arvostelu-aika">3 vuotta sitten</div>
+              </div>
+              <div class="arvostelu-tahdet" aria-label="4 tähteä">
+                <span aria-hidden="true">★★★★</span><span class="tahti-tyhja" aria-hidden="true">☆</span>
+              </div>
+            </div>
+            <p class="arvostelu-teksti">"Ihan ok, hyvä ja ihana väri. Leikkaus oli vähän vino, ei pahasti, mutta sen näkee hiukset kiinni laitettaessa."</p>
+          </article>
+
+          <article class="arvostelu-kortti scroll-reveal" aria-label="Arvostelu: Siru Sirviö">
+            <div class="arvostelu-header">
+              <div class="arvostelija-avatar" aria-hidden="true">S</div>
+              <div>
+                <div class="arvostelija-nimi">Siru Sirviö</div>
+                <div class="arvostelu-aika">7 vuotta sitten</div>
+              </div>
+              <div class="arvostelu-tahdet" aria-label="5 tähteä">
+                <span aria-hidden="true">★★★★★</span>
+              </div>
+            </div>
+            <p class="arvostelu-teksti">"Ystävällinen palvelu, asiantunteva kampaaja. Kuuntelee asiakkaan toiveet ja hoitaa hiukset kuntoon. Suuri plussa allergiaväreistä."</p>
+          </article>
+
+          <article class="arvostelu-kortti scroll-reveal" aria-label="Arvostelu: Sari Valtari">
+            <div class="arvostelu-header">
+              <div class="arvostelija-avatar" aria-hidden="true">S</div>
+              <div>
+                <div class="arvostelija-nimi">Sari Valtari</div>
+                <div class="arvostelu-aika">5 vuotta sitten</div>
+              </div>
+              <div class="arvostelu-tahdet" aria-label="5 tähteä">
+                <span aria-hidden="true">★★★★★</span>
+              </div>
+            </div>
+            <p class="arvostelu-teksti">"Todella asiantunteva ja ystävällinen palvelu."</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+    <!-- /reviews-generated -->
+
+    <!-- SIJAINTI -->
+    <section class="section sijainti-section" id="sijainti" aria-labelledby="sijainti-otsikko">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="section-tag">Löydät meidät</span>
+          <h2 id="sijainti-otsikko">Sijainti</h2>
+        </div>
+        <div class="sijainti-grid scroll-reveal">
+          <div class="map-wrap">
+            <iframe
+              src="https://maps.google.com/maps?q=Teirinkatu%206%2065350%20Vaasa&output=embed"
+              width="100%"
+              height="350"
+              style="border:0; border-radius:12px;"
+              allowfullscreen
+              loading="lazy"
+              title="Luontokampaamo SilkLine sijainti kartalla"
+              aria-label="Google Maps kartta: Teirinkatu 6, 65350 Vaasa"
+            ></iframe>
+          </div>
+          <div class="sijainti-info">
+            <div class="sijainti-block">
+              <h3>Osoite</h3>
+              <address>
+                Teirinkatu 6<br />
+                65350 Vaasa
+              </address>
+            </div>
+            <div class="sijainti-block">
+              <h3>Aukioloajat</h3>
+              <table class="aukiolo-table" aria-label="Aukioloajat">
+                <tbody>
+                  <tr><td>Maanantai</td><td>9:00 - 17:00</td></tr>
+                  <tr><td>Tiistai</td><td>9:00 - 17:00</td></tr>
+                  <tr><td>Keskiviikko</td><td>9:00 - 17:00</td></tr>
+                  <tr><td>Torstai</td><td>9:00 - 17:00</td></tr>
+                  <tr><td>Perjantai</td><td>9:00 - 17:00</td></tr>
+                  <tr class="suljettu"><td>Lauantai</td><td>Suljettu</td></tr>
+                  <tr class="suljettu"><td>Sunnuntai</td><td>Suljettu</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="sijainti-block">
+              <h3>Yhteystiedot</h3>
+              <p><a href="tel:0400450902">040 0450902</a></p>
+              <p><a href="mailto:kappe.gm@gmail.com">kappe.gm@gmail.com</a></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- YHTEYDENOTTO -->
+    <section class="section yhteystiedot-section" id="yhteystiedot" aria-labelledby="yhteys-otsikko">
+      <div class="container">
+        <div class="yhteys-grid">
+          <div class="yhteys-info scroll-reveal">
+            <span class="section-tag section-tag-light">Ajanvaraus</span>
+            <h2 id="yhteys-otsikko">Varaa aika</h2>
+            <p>Täytä lomake, niin otamme sinuun yhteyttä sopiaksemme käyntiajan. Voit myös soittaa suoraan numeroon <a href="tel:0400450902">040 0450902</a>.</p>
+            <div class="yhteys-contact-list">
+              <div class="contact-row">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M15.2 11.34L12.73 11.06C12.15 10.99 11.58 11.19 11.18 11.59L9.44 13.33C6.93 12.05 4.88 10.01 3.6 7.49L5.35 5.74C5.75 5.34 5.95 4.77 5.88 4.19L5.6 1.73C5.48 0.72 4.64 -0.01 3.62 -0.01H1.99C0.86 -0.01 -0.08 0.93 -0.01 2.06C0.55 11.14 6.8 17.38 15.87 17.94C17 18.01 17.94 17.07 17.94 15.94V14.31C17.95 13.3 17.22 12.46 15.2 11.34Z" fill="#4a7c59"/></svg>
+                <a href="tel:0400450902">040 0450902</a>
+              </div>
+              <div class="contact-row">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M16 2H2C0.9 2 0 2.9 0 4V14C0 15.1 0.9 16 2 16H16C17.1 16 18 15.1 18 14V4C18 2.9 17.1 2 16 2ZM16 6L9 10L2 6V4L9 8L16 4V6Z" fill="#4a7c59"/></svg>
+                <a href="mailto:kappe.gm@gmail.com">kappe.gm@gmail.com</a>
+              </div>
+              <div class="contact-row">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M9 0C6.24 0 4 2.24 4 5C4 8.75 9 14 9 14C9 14 14 8.75 14 5C14 2.24 11.76 0 9 0ZM9 6.5C8.17 6.5 7.5 5.83 7.5 5C7.5 4.17 8.17 3.5 9 3.5C9.83 3.5 10.5 4.17 10.5 5C10.5 5.83 9.83 6.5 9 6.5Z" fill="#4a7c59"/></svg>
+                <span>Teirinkatu 6, 65350 Vaasa</span>
+              </div>
+              <div class="contact-row">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M9 1C4.59 1 1 4.59 1 9C1 13.41 4.59 17 9 17C13.41 17 17 13.41 17 9C17 4.59 13.41 1 9 1ZM9.75 13H8.25V8.25H9.75V13ZM9.75 6.75H8.25V5.25H9.75V6.75Z" fill="#4a7c59"/></svg>
+                <span>Maanantaista perjantaihin kello 9:00 - 17:00</span>
+              </div>
+            </div>
+            <div class="some-linkit">
+              <a href="https://www.instagram.com/kampaamosilkline/" target="_blank" rel="noopener noreferrer" class="some-linkki" aria-label="SilkLine Instagramissa">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" fill="currentColor"/></svg>
+                @kampaamosilkline
+              </a>
+            </div>
+          </div>
+
+          <div class="yhteys-form-wrap scroll-reveal">
+            <form
+              class="yhteys-form"
+              id="yhteys-form" action="https://formsubmit.co/kappe.gm@gmail.com"
+              method="POST"
+              novalidate
+              aria-label="Ajanvarauslomake"
+            >
+  <input type="hidden" name="_subject" value="Yhteydenotto – Luontokampaamo SilkLine">
+  <input type="hidden" name="_captcha" value="false">
+  <input type="hidden" name="_template" value="table">
+              <div class="form-group">
+                <label for="nimi">Nimi <span aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="nimi"
+                  name="nimi"
+                  autocomplete="name"
+                  required
+                  aria-required="true"
+                  placeholder="Etunimi Sukunimi"
+                />
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="puhelin">Puhelin <span aria-hidden="true">*</span></label>
+                  <input
+                    type="tel"
+                    id="puhelin"
+                    name="puhelin"
+                    autocomplete="tel"
+                    required
+                    aria-required="true"
+                    placeholder="040 1234567"
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="sahkoposti">Sähköposti</label>
+                  <input
+                    type="email"
+                    id="sahkoposti"
+                    name="email"
+                    autocomplete="email"
+                    placeholder="sinä@esimerkki.fi"
+                  />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="palvelu">Palvelu</label>
+                <select id="palvelu" name="palvelu">
+                  <option value="">Valitse palvelu (vapaaehtoinen)</option>
+                  <option value="leikkaus">Leikkaus</option>
+                  <option value="varikasittely">Värikäsittely</option>
+                  <option value="raidat-balayage">Raidat / balayage</option>
+                  <option value="hoito">Syvähoitokäsittely</option>
+                  <option value="permanentti">Permanentti</option>
+                  <option value="juhlakampaus">Juhlakampaus</option>
+                  <option value="muu">Muu / kysy lisää</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="viesti">Viesti</label>
+                <textarea
+                  id="viesti"
+                  name="viesti"
+                  rows="4"
+                  placeholder="Kerro toiveistasi tai haluamastasi ajankohdasta..."
+                ></textarea>
+              </div>
+
+              <div class="form-status" id="form-status" role="alert" aria-live="polite"></div>
+
+              <button type="submit" class="btn btn-primary btn-large btn-block" id="submit-btn">
+                <span class="btn-text">Lähetä varaus</span>
+                <span class="btn-loader" aria-hidden="true" style="display:none;">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="3" stroke-dasharray="31.4" stroke-dashoffset="31.4"><animateTransform attributeName="transform" type="rotate" from="0 12 12" to="360 12 12" dur="0.8s" repeatCount="indefinite"/></circle></svg>
+                </span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA-PALKKI -->
+    <section class="cta-palkki" aria-label="Varaa aika kehotus">
+      <div class="container cta-palkki-inner">
+        <h2 class="cta-palkki-otsikko scroll-reveal">Milloin nähdään?</h2>
+        <p class="cta-palkki-kuvaus scroll-reveal">Varaa aika puhelimitse tai lomakkeella. Maanantaista perjantaihin kello 9:00 - 17:00.</p>
+        <a href="#yhteystiedot" class="btn btn-cta-large scroll-reveal">Varaa aika nyt</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="logo-text footer-logo">SilkLine</span>
+        <p>Hius- ja ihoystävällinen kampaamo Vaasan Suvilahdessa. Teirinkatu 6, 65350 Vaasa.</p>
+      </div>
+      <div class="footer-links">
+        <h3>Pikavalikko</h3>
+        <ul role="list">
+          <li><a href="#palvelut">Palvelut</a></li>
+          <li><a href="#hinnasto">Hinnasto</a></li>
+          <li><a href="#meista">Meistä</a></li>
+          <li><a href="#arvostelut">Arvostelut</a></li>
+          <li><a href="#sijainti">Sijainti</a></li>
+          <li><a href="#yhteystiedot">Varaa aika</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h3>Yhteystiedot</h3>
+        <address>
+          <p>Teirinkatu 6, 65350 Vaasa</p>
+          <p><a href="tel:0400450902">040 0450902</a></p>
+          <p><a href="mailto:kappe.gm@gmail.com">kappe.gm@gmail.com</a></p>
+          <p>Maanantaista perjantaihin kello 9:00 - 17:00</p>
+        </address>
+        <a href="https://www.instagram.com/kampaamosilkline/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @kampaamosilkline" class="footer-some">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" fill="currentColor"/></svg>
+          @kampaamosilkline
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Luontokampaamo SilkLine. Kuvat: <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Unsplash</a>. Verkkosivut: <a href="https://nopeatsivut.fi" target="_blank" rel="noopener noreferrer">Nopeat Sivut</a>.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
