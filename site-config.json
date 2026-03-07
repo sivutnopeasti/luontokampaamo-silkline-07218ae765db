@@ -7,34 +7,46 @@
   "issue_number": 54,
   "images": {
     "hero": {
-      "url": "https://images.unsplash.com/photo-1747832802200-7aaceb517e0c?ixid=M3w4ODYwNTl8MHwxfHNlYXJjaHwyfHxuYXR1cmFsJTIwbGlnaHQlMjBoYWlyJTIwc2Fsb258ZW58MHwwfHx8MTc3MjU3NjkwNnww&ixlib=rb-4.1.0&w=1920&q=85&auto=format&fit=crop",
+      "url": "https://images.unsplash.com/photo-1747832802200-7aaceb517e0c?ixid=M3w4ODYwNTl8MHwxfHNlYXJjaHwyfHxuYXR1cmFsJTIwbGlnaHQlMjBoYWlyJTIwc2Fsb258ZW58MHwwfHx8MTc3MjU3NjkwNnww&amp;ixlib=rb-4.1.0&amp;w=1920&amp;q=85&amp;auto=format&amp;fit=crop",
       "alt": "Kampaamo luonnonvalossa vihreää kasvillisuutta taustalla"
     },
     "image-1": {
-      "url": "https://images.unsplash.com/photo-1634225109865-7a7b6e4ef85c?ixid=M3w4ODYwNTl8MHwxfHNlYXJjaHwzfHxzY2lzc29ycyUyMGhhaXJjdXQlMjBjbG9zZS11cHxlbnwwfDB8fHwxNzcyNTc2OTA3fDA&ixlib=rb-4.1.0&w=1080&q=85&auto=format&fit=crop",
+      "url": "https://images.unsplash.com/photo-1634225109865-7a7b6e4ef85c?ixid=M3w4ODYwNTl8MHwxfHNlYXJjaHwzfHxzY2lzc29ycyUyMGhhaXJjdXQlMjBjbG9zZS11cHxlbnwwfDB8fHwxNzcyNTc2OTA3fDA&amp;ixlib=rb-4.1.0&amp;w=1080&amp;q=85&amp;auto=format&amp;fit=crop",
       "alt": "Sakset leikkauksessa lähikuva"
     },
     "image-2": {
-      "url": "https://images.unsplash.com/photo-1636471847601-987a0b793a52?ixid=M3w4ODYwNTl8MHwxfHNlYXJjaHw1fHxoYWlyJTIwY29sb3JpbmclMjBicnVzaCUyMGhpZ2hsaWdodHN8ZW58MHwwfHx8MTc3MjU3NzI2NXww&ixlib=rb-4.1.0&w=1080&q=85&auto=format&fit=crop",
+      "url": "https://images.unsplash.com/photo-1636471847601-987a0b793a52?ixid=M3w4ODYwNTl8MHwxfHNlYXJjaHw1fHxoYWlyJTIwY29sb3JpbmclMjBicnVzaCUyMGhpZ2hsaWdodHN8ZW58MHwwfHx8MTc3MjU3NzI2NXww&amp;ixlib=rb-4.1.0&amp;w=1080&amp;q=85&amp;auto=format&amp;fit=crop",
       "alt": "Hiusvärjäys – raita- ja korostuskäsittely"
     },
     "image-3": {
-      "url": "https://images.unsplash.com/photo-1759579722279-cd7f568447cb?ixid=M3w4ODYwNTl8MHwxfHNlYXJjaHwxMHx8Ym90YW5pY2FsJTIwd2VsbG5lc3MlMjBhdG1vc2phZXJlfGVufDB8MHx8fDE3NzI1NzcyNjV8MA&ixlib=rb-4.1.0&w=1080&q=85&auto=format&fit=crop",
+      "url": "https://images.unsplash.com/photo-1759579722279-cd7f568447cb?ixid=M3w4ODYwNTl8MHwxfHNlYXJjaHwxMHx8Ym90YW5pY2FsJTIwd2VsbG5lc3MlMjBhdG1vc2phZXJlfGVufDB8MHx8fDE3NzI1NzcyNjV8MA&amp;ixlib=rb-4.1.0&amp;w=1080&amp;q=85&amp;auto=format&amp;fit=crop",
       "alt": "Rauhallinen, luonnonläheinen tunnelma hoitolassa"
     },
     "image-4": {
-      "url": "https://images.unsplash.com/photo-1759579722279-cd7f568447cb?ixid=M3w4ODYwNTl8MHwxfHNlYXJjaHwxMHx8Ym90YW5pY2FsJTIwd2VsbG5lc3MlMjBhdG1vc2phZXJlfGVufDB8MHx8fDE3NzI1NzcyNjV8MA&ixlib=rb-4.1.0&w=1080&q=85&auto=format&fit=crop",
+      "url": "https://i.ibb.co/rGnX55jB/10281863553810.jpg",
+      "alt": ""
+    },
+    "image-5": {
+      "url": "https://i.ibb.co/mCvs4MJJ/Gemini-Generated-Image-x3xamlx3xamlx3xa-1.jpg",
+      "alt": ""
+    },
+    "image-6": {
+      "url": "https://i.ibb.co/9H1cT93N/Asuntoraatali-BMC-1.jpg",
+      "alt": ""
+    },
+    "image-7": {
+      "url": "https://images.unsplash.com/photo-1759579722279-cd7f568447cb?ixid=M3w4ODYwNTl8MHwxfHNlYXJjaHwxMHx8Ym90YW5pY2FsJTIwd2VsbG5lc3MlMjBhdG1vc2phZXJlfGVufDB8MHx8fDE3NzI1NzcyNjV8MA&amp;ixlib=rb-4.1.0&amp;w=1080&amp;q=85&amp;auto=format&amp;fit=crop",
       "alt": "Vihreä, rauhallinen tunnelma SilkLine-kampaamossa"
     }
   },
   "texts": {
     "h1": "Luontokampaamo SilkLgorogr",
     "h2_1": "Palvelut",
-    "h2_2": "Hinnasto",
-    "h2_3": "Hius- ja ihoystävällinen kampaamo Vaasan Suvilahdessa",
-    "h2_4": "Arvostelut",
-    "h2_5": "Sijainti",
-    "h2_6": "Varaa aika",
+    "h2_2": "Palvelut",
+    "h2_3": "Hinnasto",
+    "h2_4": "Hius- ja ihoystävällinen kampaamo Vaasan Suvilahdessa",
+    "h2_5": "Arvostelut",
+    "h2_6": "Sijainti",
     "hero_p": "Allergiavärit värjäyksiin. Leikkaukset, värikäsittelyt ja hiushoidot Vaasan Suvilahdessa."
   }
 }
